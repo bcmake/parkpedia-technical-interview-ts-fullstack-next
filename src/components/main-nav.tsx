@@ -16,6 +16,7 @@ const user = {
 
 const navigation = [
   { name: "Home", href: "/" },
+  { name: "Feed", href: "/feed" },
   { name: "Payments", href: "/payments" },
 ];
 
